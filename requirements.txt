@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+dotenv
+pymongo
+langchain-google-genai
+langchain-community
+langchain-core
+langchain-classic
+langchain-text-splitters
